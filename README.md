@@ -1,2 +1,3 @@
-# jc-lanches-site
-Site institucional da JC Lanches
+# JC Lanches
+
+Site institucional da JC Lanches, especializado em salgados e lanches.

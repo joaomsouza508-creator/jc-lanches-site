@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joaomsouza508-creator.github.io/jc-lanches-site/sitemap.xml
